@@ -23,6 +23,14 @@ A Windows Forms calculator application built with C# and .NET.
 3. Press **F5** to build and run, or use:
 
 ```bash
+   dotnet build
+```
+
+```bash
+   cd file/path/to/Calculator
+```
+
+```bash
    dotnet run
 ```
 
